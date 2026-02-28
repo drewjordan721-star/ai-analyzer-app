@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Text & Image Analyzer</h1>
+
+    <form id="workflowForm">
+        <textarea id="textInput" placeholder="Enter your text..."></textarea>
+
+        <label class="file-label">
+            Upload Image
+            <input type="file" id="imageInput" accept="image/*">
+        </label>
+
+        <button type="submit">Analyze</button>
+    </form>
+
+    <div class="loader" id="loader"></div>
+
+    <div id="responseBox"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
